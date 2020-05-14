@@ -23,6 +23,18 @@ _NB. The Neo4J interface requires a basic familiarity with Cypher to interrogate
 
 ## Changing the default database
 
-Some of the Neo4J plugins will work more semalessly if the default database is amended. This is set in the file `neo4j.conf` which can be found 
+Some of the Neo4J plugins will work more seamlessly if the default database is amended. This is set in the file `neo4j.conf` which can be found in the Application data location which was set during installation of Neo4J Desktop.
+
+Within the data storage location you will find the directory structure:
+`neo4jDatabases/database-<your instance here>/installation-<version number here>/conf/neo4j.conf`
+
+Near the start of the configuration file you'll find the lines:
+`# The name of the default database.`
+`dbms.default_database=<insert you databasename here>`
+...which can be edited accordingly and the database restarted to pick up the changes.
+
+## Using Neo4J Bloom to navigate the data
+
+
 
 
