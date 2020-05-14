@@ -11,8 +11,8 @@ The following instructions assume that the user has installed the [Neo4J Desktop
 4. When the database has started, open the Neo4J browser
 5. Use the command "`:use system`" to switch to the system database
 6. From within the system database use the command "`create database <your database name here>`"
-7. Stop the database service
-8. Open a Terminal session from the options contained below the Open button
+7. Open a Terminal session from the options contained below the Open button
+8. Stop the database service
 9. Move into the binaries directory with the command "`cd bin`"
 10. Load the sample data with the command:
 "`neo4j-admin load from='<path/to/sampledata>' --database=<your database name here> --force`"
