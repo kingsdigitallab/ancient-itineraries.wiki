@@ -42,7 +42,15 @@ Bloom allows user to define 'Perspectives' on the data. A sample perspective (bl
 
 Ensure that your Bloom session is using the correct database that you have created using the drop down list in the interface. The Perspective file provided can be imported using the button on the right.
 
+_NB. It is also possible to edit the data through the Bloom interface, though this isn't recommended by the current author._
 
+Find a 'starting node' by clicking in the Search area and starting to type 'ConceptualObject' - autocomplete will suggest a category which you can select, and this will return two nodes into the interface.
+
+Right-click on the Node labelled 2, and Dismiss it, leaving just the Node labelled 1.
+
+Right-clicking again will show the option to expand the connections to this node.
+
+Please refer to Neo4J Bloom documentation to explore more fully.
 
 
 
