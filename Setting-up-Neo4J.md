@@ -35,6 +35,20 @@ Near the start of the configuration file you'll find the lines:
 
 ## Using Neo4J Bloom to navigate the data
 
+Neo4J Bloom provides a simpler interface for exploring the dataset without knowledge of the Cypher query language.
+Firstly ,with the database running, select Open > Neo4J Bloom.
+
+Bloom allows user to define 'Perspectives' on the data. A sample perspective (bloom_perspective.json) is provided here as a JSON file which can be imported.
+
+Ensure that your Bloom session is using the correct database that you have created using the drop down list in the interface. The Perspective file provided can be imported using the button on the right.
+
+
+
+
+
+
+
+
 
 
 
