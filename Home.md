@@ -11,6 +11,6 @@ As a part of the work undertaken during the [Ancient Itineraries](https://ancien
 ## Static Visualisations
 
 
-[neo4jSetup][https://github.com/kingsdigitallab/ancient-itineraries/wiki/Setting-up-Neo4J]
+[neo4jSetup]: https://github.com/kingsdigitallab/ancient-itineraries/wiki/Setting-up-Neo4J
 
 
