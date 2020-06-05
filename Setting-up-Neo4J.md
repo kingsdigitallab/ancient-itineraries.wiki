@@ -42,7 +42,7 @@ Bloom allows user to define 'Perspectives' on the data. A sample perspective (bl
 
 Ensure that your Bloom session is using the correct database that you have created using the drop down list in the interface. The Perspective file provided can be imported using the button on the right.
 
-_NB. It is also possible to edit the data through the Bloom interface, though this isn't recommended by the current author._
+_NB. It is also possible to edit the data through the Bloom interface, though this isn't recommended here._
 
 Find a 'starting node' by clicking in the Search area and starting to type 'ConceptualObject' - autocomplete will suggest a category which you can select, and this will return two nodes into the interface.
 
