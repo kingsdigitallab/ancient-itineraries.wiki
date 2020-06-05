@@ -15,7 +15,8 @@ The following instructions assume that the user has installed the [Neo4J Desktop
 8. Stop the database service
 9. Move into the binaries directory with the command "`cd bin`"
 10. Load the sample data with the command:
-"`neo4j-admin load from='<path/to/sampledata>' --database=<your database name here> --force`"
+"`neo4j-admin load --from="<path/to/sampledata>" --database=<your database name here> --force`"
+(Use backslashes \ on Windows systems)
 11. Restart the database service and open the Neo4J browser again
 12. Use the command "`:use <your database name here>`" to switch to the loaded data
 
